@@ -1,0 +1,8 @@
+{
+  "name": "Uganda Learn Hub",
+  "description": "A mobile-first, low-bandwidth e-learning platform designed for schools, refugees, entrepreneurs, and youth in Uganda with offline-first support and multilingual AI assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
